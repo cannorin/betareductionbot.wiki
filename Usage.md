@@ -42,6 +42,9 @@ You can use variables declared by ```:=``` by adding "&" to its head.
 
 β-reduction result can be assigned to variable using ```:b=``` instead.
 
+    you:    @b_rdct x :b= &S &K &K
+    b_rdct: @you x := (λz.z) (will expire in 30 minutes)
+
 You can use these variables without declaring them below:
 
     s, S := (^xyz.xz(yz))
