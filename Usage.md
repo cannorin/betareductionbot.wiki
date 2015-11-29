@@ -40,6 +40,8 @@ You can use variables declared by ```:=``` by adding "&" to its head.
     you:    @b_rdct &x
     b_rdct: @you (λz.z)
 
+β-reduction result can be assigned to variable using ```:b=``` instead.
+
 You can use these variables without declaring them below:
 
     s, S := (^xyz.xz(yz))
